@@ -1,0 +1,8 @@
+.venv-1/
+__pycache__/
+*.pyc
+.vscode/
+.streamlit/secrets.toml
+models/cf_model.keras
+*.log
+.DS_Store
